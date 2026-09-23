@@ -1,0 +1,12 @@
+2026-09-19 12:35:08 [LogLevel.INFO] Application started
+2026-09-19 12:35:08 [LogLevel.DEBUG] User service initialized
+2026-09-19 12:35:08 [LogLevel.WARN] Payment service is slow
+2026-09-19 12:35:08 [LogLevel.ERROR] Payment failed
+2026-09-19 12:36:26 [LogLevel.INFO] Application started
+2026-09-19 12:36:26 [LogLevel.DEBUG] User service initialized
+2026-09-19 12:36:26 [LogLevel.WARN] Payment service is slow
+2026-09-19 12:36:26 [LogLevel.ERROR] Payment failed
+2026-09-19 12:40:41 [LogLevel.INFO] Application started
+2026-09-19 12:40:41 [LogLevel.DEBUG] User service initialized
+2026-09-19 12:40:41 [LogLevel.WARN] Payment service is slow
+2026-09-19 12:40:41 [LogLevel.ERROR] Payment failed
